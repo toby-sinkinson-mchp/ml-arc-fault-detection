@@ -1,0 +1,39 @@
+# Large Dataset Files
+# Exclude CSV files until storage solution is determined
+ieee-dataset/*.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data files
+*.pkl
+*.pickle
+*.h5
+*.hdf5
